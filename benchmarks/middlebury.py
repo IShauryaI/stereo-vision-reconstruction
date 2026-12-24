@@ -15,7 +15,11 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-from src.assignment_4.reconstruction_3d import match, read_middlebury_calibration, to_points
+from src.assignment_4.reconstruction_3d import (
+    match,
+    read_middlebury_calibration,
+    to_points,
+)
 
 
 def read_pfm(path: Path) -> np.ndarray:
