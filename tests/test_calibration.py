@@ -1,12 +1,10 @@
-import pytest
 import numpy as np
-from src.utils.io_helpers import robust_loadtxt
+
 
 def test_robust_loadtxt_with_header():
     """Test loading data with header row"""
     # This would require actual test data files
     # Placeholder for structure
-    pass
 
 def test_projection_matrix_shape():
     """Test that projection matrix has correct dimensions"""

@@ -19,7 +19,7 @@ Average over the 15 Middlebury training scenes at quarter size, compared with th
 
 **Where it struggles:** 23% of pixels are still off by more than 2 pixels. Most are in areas only one camera can see, on plain walls, or where the light differs between the photos. Three of the 15 scenes have a typical error above half a pixel.
 
-A small PyTorch network was also tested to correct these areas. It was trained on 3,600 generated scenes and changed the share of bad pixels on real photos only from 22.8% to 22.7%, so it is not included.
+A small PyTorch network was also tested to correct these areas. It was trained on 3,600 generated scenes. Halfway through training, the share of bad pixels on real photos had only moved from 22.8% to 22.7%, so it was stopped and is not included.
 
 ## Run it
 

@@ -14,7 +14,6 @@ import re
 import time
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Optional, Tuple
 
 import cv2
 import numpy as np
@@ -49,7 +48,7 @@ def read_middlebury_calibration(path: Path) -> Camera:
     )
 
 
-def match(left: np.ndarray, right: np.ndarray, max_disparity: int) -> Tuple[np.ndarray, np.ndarray]:
+def match(left: np.ndarray, right: np.ndarray, max_disparity: int) -> tuple[np.ndarray, np.ndarray]:
     """Return (dense disparity, mask of directly matched pixels).
 
     The mask is True where a match was found in both directions. Everywhere else the
@@ -92,8 +91,8 @@ def match(left: np.ndarray, right: np.ndarray, max_disparity: int) -> Tuple[np.n
 
 
 def to_points(
-    disparity: np.ndarray, image: np.ndarray, camera: Camera, keep: Optional[np.ndarray] = None
-) -> Tuple[np.ndarray, np.ndarray]:
+    disparity: np.ndarray, image: np.ndarray, camera: Camera, keep: np.ndarray | None = None
+) -> tuple[np.ndarray, np.ndarray]:
     """Return (points, colors). Points are in the same unit as the camera baseline."""
     mask = disparity + camera.doffs > 0.5
     if keep is not None:
