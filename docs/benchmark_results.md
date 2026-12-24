@@ -1,12 +1,3 @@
-# Benchmark Results
+# Benchmark results
 
-## Calibration Accuracy
-- OpenCV Method: TBD
-- SVD Method: TBD
-
-## Processing Performance
-- Assignment 2: TBD ms/frame
-- Assignment 3 (StereoBM): TBD ms/frame
-- Assignment 3 (ZNCC): TBD ms/frame
-
-[To be completed after running benchmarks]
+Measured with `python -m benchmarks.middlebury`. The numbers for each scene are in [results/middlebury.json](../results/middlebury.json), and the [README](../README.md) explains them.
